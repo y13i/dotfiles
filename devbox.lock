@@ -1,41 +1,41 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "chezmoi@2.74.1": {
-      "last_modified": "2026-11-11T14:42:58Z",
-      "resolved": "github:NixOS/nixpkgs/9397dcb09c9598a33509fbc0cce699bd4e6c84d5#chezmoi",
+    "chezmoi@2.74.2": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#chezmoi",
       "source": "devbox-search",
-      "version": "2.74.1",
+      "version": "2.74.2",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/w1yi7h1h2v6fdbg19v6l8ibrxpdcijma-chezmoi-2.74.1",
+              "path": "/nix/store/pvjyxki0rz0z83v43d6m15l7m878bcnv-chezmoi-2.74.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/w1yi7h1h2v6fdbg19v6l8ibrxpdcijma-chezmoi-2.74.1"
+          "store_path": "/nix/store/pvjyxki0rz0z83v43d6m15l7m878bcnv-chezmoi-2.74.2"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1is431rpsbcp3c8lcxi6w1s1pzwgqj7h-chezmoi-2.74.1",
+              "path": "/nix/store/rkb4mzpr0ac1by53afnpc3cwm33lvsz1-chezmoi-2.74.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/1is431rpsbcp3c8lcxi6w1s1pzwgqj7h-chezmoi-2.74.1"
+          "store_path": "/nix/store/rkb4mzpr0ac1by53afnpc3cwm33lvsz1-chezmoi-2.74.2"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/sd5kdikqvcdlrs6v3xj1jw13nl05wd2i-chezmoi-2.74.1",
+              "path": "/nix/store/syh1f657vspbs93f8b5qrb5q4q1ryzmm-chezmoi-2.74.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/sd5kdikqvcdlrs6v3xj1jw13nl05wd2i-chezmoi-2.74.1"
+          "store_path": "/nix/store/syh1f657vspbs93f8b5qrb5q4q1ryzmm-chezmoi-2.74.2"
         }
       }
     },
