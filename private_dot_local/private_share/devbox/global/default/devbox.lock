@@ -168,6 +168,119 @@
         }
       }
     },
+    "ffmpeg-full@9.0.2": {
+      "last_modified": "2026-12-01T01:59:09Z",
+      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#ffmpeg-full",
+      "source": "devbox-search",
+      "version": "9.0.2",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "bin",
+              "path": "/nix/store/yyndb04xr5mpas9blsagifm830vvfv0r-ffmpeg-full-9.0.2-bin",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/rmzqgi63g03kfjpkxng3y0dq9sbcnf7b-ffmpeg-full-9.0.2-man",
+              "default": true
+            },
+            {
+              "name": "data",
+              "path": "/nix/store/jmy4v0k0rj00qvpvvfhbz8y186vd7llw-ffmpeg-full-9.0.2-data"
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/r11x2saa95mpzwnz0w35sgd8v6r1ynal-ffmpeg-full-9.0.2-dev"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/4lnrv1bfd01vw90kp4f34fnm2x544833-ffmpeg-full-9.0.2-doc"
+            },
+            {
+              "name": "lib",
+              "path": "/nix/store/1m11idac3p9651n5r2dzzr0h8pn9dihr-ffmpeg-full-9.0.2-lib"
+            },
+            {
+              "name": "out",
+              "path": "/nix/store/m0vbqqbrhg83zpsglw13c04fshwm9xcf-ffmpeg-full-9.0.2"
+            }
+          ],
+          "store_path": "/nix/store/yyndb04xr5mpas9blsagifm830vvfv0r-ffmpeg-full-9.0.2-bin"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "bin",
+              "path": "/nix/store/r99d37kpjz1xi0gr2ancxplxcwb8qc6i-ffmpeg-full-9.0.2-bin",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/h3bycvsjg9bwlwqd4yv0ghnz6p359ipb-ffmpeg-full-9.0.2-man",
+              "default": true
+            },
+            {
+              "name": "data",
+              "path": "/nix/store/527k0kqg0dba3y6rzshj1ih7sgx47zgd-ffmpeg-full-9.0.2-data"
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/4zgya4r851kmk6fsabhydwzgv8cggivl-ffmpeg-full-9.0.2-dev"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/fk90l3hvds4dh5kcgnaic4w17qfqbgk5-ffmpeg-full-9.0.2-doc"
+            },
+            {
+              "name": "lib",
+              "path": "/nix/store/azklj68lfrf0q63cw2p25my4ayg7r27x-ffmpeg-full-9.0.2-lib"
+            },
+            {
+              "name": "out",
+              "path": "/nix/store/mwnwa5wns7qkx8n0p4k680933hdjk9f0-ffmpeg-full-9.0.2"
+            }
+          ],
+          "store_path": "/nix/store/r99d37kpjz1xi0gr2ancxplxcwb8qc6i-ffmpeg-full-9.0.2-bin"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "bin",
+              "path": "/nix/store/z40vxsk0qkffqa3j6wjshazysplih209-ffmpeg-full-9.0.2-bin",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/2f5xv85pcgi2rdfph2p1g31fvlxpxq18-ffmpeg-full-9.0.2-man",
+              "default": true
+            },
+            {
+              "name": "data",
+              "path": "/nix/store/yzw14z34mrdd4f7y2gamzs275pshj1yj-ffmpeg-full-9.0.2-data"
+            },
+            {
+              "name": "dev",
+              "path": "/nix/store/a9wa6v1dqdlxlavv0ypnycx51sp88mz0-ffmpeg-full-9.0.2-dev"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/0i1rfg6z1v7d28w9ky0ic0ry2pl2567a-ffmpeg-full-9.0.2-doc"
+            },
+            {
+              "name": "lib",
+              "path": "/nix/store/9lvcjq97gmlr4br7afb5jmmz1p44isv9-ffmpeg-full-9.0.2-lib"
+            },
+            {
+              "name": "out",
+              "path": "/nix/store/kyl75d6wy3hd8c9v40dp03pyykv24nmy-ffmpeg-full-9.0.2"
+            }
+          ],
+          "store_path": "/nix/store/z40vxsk0qkffqa3j6wjshazysplih209-ffmpeg-full-9.0.2-bin"
+        }
+      }
+    },
     "fzf@0.75.0": {
       "last_modified": "2026-12-01T01:59:09Z",
       "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#fzf",
@@ -1021,6 +1134,83 @@
             }
           ],
           "store_path": "/nix/store/c6rf1w4j839g0zcsmww99ad2cf3fm9mf-trufflehog-3.100.0"
+        }
+      }
+    },
+    "yt-dlp@2026.11.23": {
+      "last_modified": "2026-12-01T01:59:09Z",
+      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#yt-dlp",
+      "source": "devbox-search",
+      "version": "2026.11.23",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/0zd5fxqwswffb5k5d3mirhyx1cldn45w-yt-dlp-2026.11.23",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/kkygrbzlc4av15d4qa4rkqpmg91354wk-yt-dlp-2026.11.23-man",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/bjcjrf2r3cdkdg8zd4bc2rrkkgh6f6rp-yt-dlp-2026.11.23-dist"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/3d9rjwgfzz71kbgvff60z5lz7r111djy-yt-dlp-2026.11.23-doc"
+            }
+          ],
+          "store_path": "/nix/store/0zd5fxqwswffb5k5d3mirhyx1cldn45w-yt-dlp-2026.11.23"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/yk44rdhk0r55kwn13zlz0xl414igbl40-yt-dlp-2026.11.23",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/yz5yxlxy56jx38bnb9y9dxi6hcmwwzd0-yt-dlp-2026.11.23-man",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/gfvkpisyid3qz4z9jqvigq8b6ihk0rkc-yt-dlp-2026.11.23-dist"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/jx7g57lfmnpxn1q7cjhvw2gg1ns3i284-yt-dlp-2026.11.23-doc"
+            }
+          ],
+          "store_path": "/nix/store/yk44rdhk0r55kwn13zlz0xl414igbl40-yt-dlp-2026.11.23"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/mvid2kvhzvwhp4lpnngjcg41q7lr3qy3-yt-dlp-2026.11.23",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/5kai0dd71gdv40kzi4l03c8v8qn5ikbi-yt-dlp-2026.11.23-man",
+              "default": true
+            },
+            {
+              "name": "dist",
+              "path": "/nix/store/8phfq4vmkcby6w14360drmr3ll4nvndq-yt-dlp-2026.11.23-dist"
+            },
+            {
+              "name": "doc",
+              "path": "/nix/store/h14cj3ga9i80xsjhdrcr1vrjm1za6w2v-yt-dlp-2026.11.23-doc"
+            }
+          ],
+          "store_path": "/nix/store/mvid2kvhzvwhp4lpnngjcg41q7lr3qy3-yt-dlp-2026.11.23"
         }
       }
     },
