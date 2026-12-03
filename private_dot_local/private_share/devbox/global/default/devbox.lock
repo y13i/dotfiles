@@ -504,6 +504,130 @@
         }
       }
     },
+    "kubectl-ktop@0.7.9": {
+      "last_modified": "2026-12-01T01:59:09Z",
+      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#kubectl-ktop",
+      "source": "devbox-search",
+      "version": "0.7.9",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1l7gm999667492kkvydwg12syl9fji04-kubectl-ktop-0.7.9",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1l7gm999667492kkvydwg12syl9fji04-kubectl-ktop-0.7.9"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/q16lp5xahwickf3f57fgj22ab0r3qz32-kubectl-ktop-0.7.9",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/q16lp5xahwickf3f57fgj22ab0r3qz32-kubectl-ktop-0.7.9"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/ihk4kd2s5n8rjb18pqasqgy9as46csjg-kubectl-ktop-0.7.9",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/ihk4kd2s5n8rjb18pqasqgy9as46csjg-kubectl-ktop-0.7.9"
+        }
+      }
+    },
+    "kubectl-neat@2.0.3": {
+      "last_modified": "2026-12-01T01:59:09Z",
+      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#kubectl-neat",
+      "source": "devbox-search",
+      "version": "2.0.3",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/b0jp4fli7hckl300bamlm18jfdbizkyb-kubectl-neat-2.0.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/b0jp4fli7hckl300bamlm18jfdbizkyb-kubectl-neat-2.0.3"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/pkqxjqvmb11r8basfw9frhj4m8fyb7hw-kubectl-neat-2.0.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/pkqxjqvmb11r8basfw9frhj4m8fyb7hw-kubectl-neat-2.0.3"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/d2jpm3szg5yp2kr804am6zj57mfazbc3-kubectl-neat-2.0.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/d2jpm3szg5yp2kr804am6zj57mfazbc3-kubectl-neat-2.0.3"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/v954if8pmzvr1j6fc7v3gpx29n23x6x4-kubectl-neat-2.0.3",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/v954if8pmzvr1j6fc7v3gpx29n23x6x4-kubectl-neat-2.0.3"
+        }
+      }
+    },
+    "kubectl-view-allocations@3.2.0": {
+      "last_modified": "2026-12-01T01:59:09Z",
+      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#kubectl-view-allocations",
+      "source": "devbox-search",
+      "version": "3.2.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/5bvfpby7y6zpp387zq9bk2jmi8prvsbz-kubectl-view-allocations-3.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/5bvfpby7y6zpp387zq9bk2jmi8prvsbz-kubectl-view-allocations-3.2.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/1pw1yjdc91zf2scsv4a89b9azd0py0yc-kubectl-view-allocations-3.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/1pw1yjdc91zf2scsv4a89b9azd0py0yc-kubectl-view-allocations-3.2.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/14yscgqmiy522fjzv9af9m8175cd0a9a-kubectl-view-allocations-3.2.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/14yscgqmiy522fjzv9af9m8175cd0a9a-kubectl-view-allocations-3.2.0"
+        }
+      }
+    },
     "kubectl@1.37.2": {
       "last_modified": "2026-12-01T01:59:09Z",
       "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#kubectl",

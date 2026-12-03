@@ -1,5 +1,3 @@
-brew "krew"
-
 cask "claude-code"
 cask "dbeaver-community"
 cask "keepingyouawake"
@@ -7,8 +5,3 @@ cask "openlens"
 cask "unnaturalscrollwheels"
 cask "zed"
 cask "zed-delta"
-
-krew "ktop"
-krew "neat"
-krew "resource-capacity"
-krew "view-allocations"
