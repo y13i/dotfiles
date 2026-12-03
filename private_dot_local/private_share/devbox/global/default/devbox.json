@@ -19,7 +19,6 @@
     "tree@2.3.2",
     "zoxide@0.10.0",
     "k9s@0.51.0",
-    "_1password-cli@2.42.0",
-    "aws-vault@7.18.0"
+    "_1password-cli@2.42.0"
   ]
 }

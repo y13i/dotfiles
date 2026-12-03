@@ -77,44 +77,6 @@
         }
       }
     },
-    "aws-vault@7.18.0": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#aws-vault",
-      "source": "devbox-search",
-      "version": "7.18.0",
-      "systems": {
-        "aarch64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/zdp14fybf36qf5lzzhrv1h7s7fn45kyq-aws-vault-7.18.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/zdp14fybf36qf5lzzhrv1h7s7fn45kyq-aws-vault-7.18.0"
-        },
-        "aarch64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/w1racdni2pghlk6yf2xcdy8m4zjrzw01-aws-vault-7.18.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/w1racdni2pghlk6yf2xcdy8m4zjrzw01-aws-vault-7.18.0"
-        },
-        "x86_64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/bcprvrjhnjrm2c2y87a4v3xip1xmi6ij-aws-vault-7.18.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/bcprvrjhnjrm2c2y87a4v3xip1xmi6ij-aws-vault-7.18.0"
-        }
-      }
-    },
     "dprint@0.64.3": {
       "last_modified": "2026-11-03T19:55:20Z",
       "resolved": "github:NixOS/nixpkgs/9d3b8db48266c17be0b5f9c6360c3ecfbac3d1f5#dprint",
