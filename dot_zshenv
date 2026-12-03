@@ -1,1 +1,6 @@
 export ZDOTDIR="${HOME}/.zsh"
+
+# devbox.sh is sourced last in .zshrc (#6), but oh-my-zsh plugins and the
+# `command -v` checks in fzf.sh, zoxide.sh and kubectl.sh run earlier. Put the
+# devbox global profile on PATH up front so tools installed there are found.
+path=("${HOME}/.local/share/devbox/global/default/.devbox/nix/profile/default/bin" $path)
