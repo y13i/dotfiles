@@ -1099,41 +1099,41 @@
         }
       }
     },
-    "trufflehog@3.100.0": {
-      "last_modified": "2026-11-21T08:18:15Z",
-      "resolved": "github:NixOS/nixpkgs/93a9ed0a866099a230ed5146a5bb7d16fd5c9b14#trufflehog",
+    "trufflehog@3.100.1": {
+      "last_modified": "2026-12-01T01:59:09Z",
+      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#trufflehog",
       "source": "devbox-search",
-      "version": "3.100.0",
+      "version": "3.100.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/svb92q44jjqnpdl46gq4rz6y1hi3b315-trufflehog-3.100.0",
+              "path": "/nix/store/g34xq4j2g7ly4728sr3l1yscxjww00xs-trufflehog-3.100.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/svb92q44jjqnpdl46gq4rz6y1hi3b315-trufflehog-3.100.0"
+          "store_path": "/nix/store/g34xq4j2g7ly4728sr3l1yscxjww00xs-trufflehog-3.100.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/hcqwqbv1h2mfh228gms75jzbwc7l1bdm-trufflehog-3.100.0",
+              "path": "/nix/store/004lkdlifcdaixs0f7148n63zi2f91rk-trufflehog-3.100.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/hcqwqbv1h2mfh228gms75jzbwc7l1bdm-trufflehog-3.100.0"
+          "store_path": "/nix/store/004lkdlifcdaixs0f7148n63zi2f91rk-trufflehog-3.100.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/c6rf1w4j839g0zcsmww99ad2cf3fm9mf-trufflehog-3.100.0",
+              "path": "/nix/store/ggrx2hnklqz8g1bcb3zdk9jg32w2h976-trufflehog-3.100.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/c6rf1w4j839g0zcsmww99ad2cf3fm9mf-trufflehog-3.100.0"
+          "store_path": "/nix/store/ggrx2hnklqz8g1bcb3zdk9jg32w2h976-trufflehog-3.100.1"
         }
       }
     },
