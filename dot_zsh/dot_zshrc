@@ -1,5 +1,10 @@
 export ZSH="${HOME}/.oh-my-zsh"
 
+# devbox.sh is sourced last (#6), but plugins.sh (git), oh-my-zsh plugins and
+# the `command -v` checks in fzf.sh, zoxide.sh and kubectl.sh run earlier. Put
+# the devbox global profile on PATH up front so tools installed there are found.
+path=("${HOME}/.local/share/devbox/global/default/.devbox/nix/profile/default/bin" $path)
+
 if [ ! -d $ZSH ]; then
   sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 fi
