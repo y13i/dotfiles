@@ -77,41 +77,41 @@
         }
       }
     },
-    "dprint@0.64.3": {
-      "last_modified": "2026-11-03T19:55:20Z",
-      "resolved": "github:NixOS/nixpkgs/9d3b8db48266c17be0b5f9c6360c3ecfbac3d1f5#dprint",
+    "dprint@0.65.0": {
+      "last_modified": "2026-12-01T01:59:09Z",
+      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#dprint",
       "source": "devbox-search",
-      "version": "0.64.3",
+      "version": "0.65.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/7lxfj9b0l18rcfdc5diczgg6s75d50pr-dprint-0.64.3",
+              "path": "/nix/store/h95csi97kgrb0nx71sin0y2awgj7jb25-dprint-0.65.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/7lxfj9b0l18rcfdc5diczgg6s75d50pr-dprint-0.64.3"
+          "store_path": "/nix/store/h95csi97kgrb0nx71sin0y2awgj7jb25-dprint-0.65.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0a6z2llpgpzflfqnylcxj58x0wc235ad-dprint-0.64.3",
+              "path": "/nix/store/3zssj4qrs1rljkzbj7sbd7x780xpdpdf-dprint-0.65.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/0a6z2llpgpzflfqnylcxj58x0wc235ad-dprint-0.64.3"
+          "store_path": "/nix/store/3zssj4qrs1rljkzbj7sbd7x780xpdpdf-dprint-0.65.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/kvqsz0bixydbyhkdkjs73zx9vqnjpzls-dprint-0.64.3",
+              "path": "/nix/store/4jsqir18snv871s6q1p5adi2z78myqc3-dprint-0.65.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/kvqsz0bixydbyhkdkjs73zx9vqnjpzls-dprint-0.64.3"
+          "store_path": "/nix/store/4jsqir18snv871s6q1p5adi2z78myqc3-dprint-0.65.0"
         }
       }
     },
