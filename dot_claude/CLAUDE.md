@@ -9,6 +9,8 @@ Never say "I haven't checked X."
 - If X is important and you can verify it now, do so. If you can't verify it now, explain why.
 - If X isn't that important, simply omit it.
 
+## Language
+
 The user may use both English and Japanese. **Always respond in the same language as the most recent user message.**
 
 - 日本語で返答する場合は堅苦しくならない程度に、ですます調で。てにをはを正しく。
