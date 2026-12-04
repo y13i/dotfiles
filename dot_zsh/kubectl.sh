@@ -1,4 +1,4 @@
-if command -v kubectl &>/dev/null; then eval "$(kubectl completion zsh)"; fi
+# Completion comes from the oh-my-zsh kubectl plugin, which caches it.
 
 alias kg="kubectl get"
 alias kd="kubectl describe"
