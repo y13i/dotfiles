@@ -1,5 +1,6 @@
 cask "claude-code"
 cask "dbeaver-community"
+cask "font-cascadia-code-nf"
 cask "keepingyouawake"
 cask "openlens"
 cask "unnaturalscrollwheels"
