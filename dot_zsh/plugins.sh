@@ -1,56 +1,53 @@
-# Pin every plugin to a commit hash instead of following its default branch.
-# To update: bump the hash after reviewing the diff.
-plugin_pins=(
+# Pin Oh My Zsh and every plugin to a commit hash instead of following the
+# default branch. Renovate (customManagers in renovate.json) opens a PR when
+# upstream HEAD moves; review the diff there before merging.
+#
+# Oh My Zsh comes first: the plugins are installed inside it ($ZSH/custom).
+# Its own updater is disabled in .zshrc, so that it stays at the pin.
+pins=(
+  "https://github.com/ohmyzsh/ohmyzsh" 8ba0ed4edeee39d4a00796279362a131056ad809
   "https://github.com/zsh-users/zsh-autosuggestions" 85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5
   "https://github.com/zsh-users/zsh-syntax-highlighting" 1d85c692615a25fe2293bdd44b34c217d5d2bf04
   "https://github.com/MenkeTechnologies/zsh-expand" 2375f1d6418c82edeed4b85283ef25af687df6fd
 )
 
-ZSH_CUSTOM=${ZSH_CUSTOM:-~/.oh-my-zsh/custom}
-stamp="${XDG_CACHE_HOME:-$HOME/.cache}/zsh-plugin-pin-check"
+ZSH_CUSTOM=${ZSH_CUSTOM:-$ZSH/custom}
 netfail="${XDG_CACHE_HOME:-$HOME/.cache}/zsh-plugin-net-fail"
 
-# $recent: upstream was polled within the last 30 days.
 # $failed: git failed within the last hour, so leave the network alone.
-recent=($stamp(Nmd-30))
 failed=($netfail(Nmh-1))
 
-for repo pin in $plugin_pins; do
+for repo pin in $pins; do
   (( $#failed )) && break
 
-  plugin="${ZSH_CUSTOM}/plugins/${${repo:t}%.git}"
-
-  if [ ! -r "$plugin/.git/HEAD" ] || [ "$(<$plugin/.git/HEAD)" != "$pin" ]; then
-    # Assemble in a temp dir and swap it in, so that a failed fetch cannot leave
-    # a half-installed plugin behind.
-    tmp="${plugin}.tmp.$$"
-
-    if git init -q "$tmp" &&
-      git -C "$tmp" remote add origin "$repo" &&
-      git -C "$tmp" fetch -q --depth 1 origin "$pin" &&
-      git -C "$tmp" checkout -q --detach "$pin"; then
-      rm -rf "$plugin" && mv "$tmp" "$plugin"
-    else
-      rm -rf "$tmp"
-      mkdir -p "${netfail:h}" && : >| "$netfail"
-      failed=($netfail)
-    fi
+  name="${${repo:t}%.git}"
+  if [ "$name" = ohmyzsh ]; then
+    dir="$ZSH"
+  else
+    dir="${ZSH_CUSTOM}/plugins/${name}"
   fi
 
-  (( $#recent || $#failed )) || {
-    latest="${$(git ls-remote "$repo" HEAD)%%[[:space:]]*}"
+  [ -r "$dir/.git/HEAD" ] && [ "$(<$dir/.git/HEAD)" = "$pin" ] && continue
 
-    if [ -n "$latest" ]; then
-      [ "$latest" != "$pin" ] &&
-        print -u2 -r -- "${${repo:t}%.git}: ${repo}/compare/${pin[1,7]}...${latest[1,7]}"
-    else
-      mkdir -p "${netfail:h}" && : >| "$netfail"
-      failed=($netfail)
-    fi
+  if [ -d "$dir/.git" ]; then
+    # Update in place, so that untracked files inside the work tree (Oh My Zsh's
+    # custom/, cache/ and completions/) survive. A failed fetch changes nothing.
+    git -C "$dir" fetch -q --depth 1 "$repo" "$pin" &&
+      git -C "$dir" checkout -q --detach "$pin"
+  else
+    # Fresh install: assemble in a temp dir and move it into place, so that a
+    # failed fetch cannot leave a half-installed checkout behind.
+    tmp="${dir}.tmp.$$"
+    git init -q "$tmp" &&
+      git -C "$tmp" fetch -q --depth 1 "$repo" "$pin" &&
+      git -C "$tmp" checkout -q --detach "$pin" &&
+      rm -rf "$dir" && mv "$tmp" "$dir"
+  fi || {
+    [ -n "$tmp" ] && rm -rf "$tmp"
+    mkdir -p "${netfail:h}" && : >| "$netfail"
+    failed=($netfail)
   }
+  tmp=
 done
 
-# Only claim to have polled when every repository answered.
-(( $#recent || $#failed )) || { mkdir -p "${stamp:h}" && : >| "$stamp" }
-
-unset repo pin plugin tmp latest stamp netfail recent failed plugin_pins
+unset repo pin name dir tmp netfail failed pins
