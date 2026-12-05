@@ -31,23 +31,38 @@ for repo pin in $pins; do
 
   if [ -d "$dir/.git" ]; then
     # Update in place, so that untracked files inside the work tree (Oh My Zsh's
-    # custom/, cache/ and completions/) survive. A failed fetch changes nothing.
-    git -C "$dir" fetch -q --depth 1 "$repo" "$pin" &&
-      git -C "$dir" checkout -q --detach "$pin"
+    # custom/, cache/ and completions/) survive. Fetch only when the commit is
+    # not already there (e.g. HEAD is on a branch that points at the pin).
+    if git -C "$dir" cat-file -e "${pin}^{commit}" 2>/dev/null ||
+      git -C "$dir" fetch -q --depth 1 "$repo" "$pin"; then
+      # A local problem (e.g. edited tracked files), not a network one: warn
+      # and move on to the other pins without suppressing the network.
+      git -C "$dir" checkout -q --detach "$pin" ||
+        print -u2 -r -- "plugins.sh: could not check out ${pin[1,7]} in ${dir}"
+      continue
+    fi
   else
     # Fresh install: assemble in a temp dir and move it into place, so that a
     # failed fetch cannot leave a half-installed checkout behind.
     tmp="${dir}.tmp.$$"
-    git init -q "$tmp" &&
+    if git init -q "$tmp" &&
       git -C "$tmp" fetch -q --depth 1 "$repo" "$pin" &&
-      git -C "$tmp" checkout -q --detach "$pin" &&
-      rm -rf "$dir" && mv "$tmp" "$dir"
-  fi || {
-    [ -n "$tmp" ] && rm -rf "$tmp"
-    mkdir -p "${netfail:h}" && : >| "$netfail"
-    failed=($netfail)
-  }
-  tmp=
+      git -C "$tmp" checkout -q --detach "$pin"; then
+      # Never delete what is already at $dir: remove it only when it is an
+      # empty directory, and otherwise move it aside.
+      if [ -e "$dir" ] && ! rmdir "$dir" 2>/dev/null; then
+        mv "$dir" "${dir}.bak.$$" &&
+          print -u2 -r -- "plugins.sh: moved ${dir} (not a git checkout) to ${dir}.bak.$$"
+      fi
+      [ -e "$dir" ] || mv "$tmp" "$dir"
+      rm -rf "$tmp"
+      continue
+    fi
+    rm -rf "$tmp"
+  fi
+
+  mkdir -p "${netfail:h}" && : >| "$netfail"
+  failed=($netfail)
 done
 
 unset repo pin name dir tmp netfail failed pins
