@@ -5,11 +5,12 @@ export ZSH="${HOME}/.oh-my-zsh"
 # the devbox global profile on PATH up front so tools installed there are found.
 path=("${HOME}/.local/share/devbox/global/default/.devbox/nix/profile/default/bin" $path)
 
-if [ ! -d $ZSH ]; then
-  sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
-fi
-
+# Installs Oh My Zsh and its plugins at pinned commits.
 source $ZDOTDIR/plugins.sh
+
+# Updates come through the pin in plugins.sh (bumped by Renovate), not Oh My
+# Zsh's own updater.
+zstyle ':omz:update' mode disabled
 
 # https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
 ZSH_THEME="agnoster"
