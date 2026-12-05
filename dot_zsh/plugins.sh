@@ -8,7 +8,7 @@ pins=(
   "https://github.com/ohmyzsh/ohmyzsh" 8ba0ed4edeee39d4a00796279362a131056ad809
   "https://github.com/zsh-users/zsh-autosuggestions" 85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5
   "https://github.com/zsh-users/zsh-syntax-highlighting" 1d85c692615a25fe2293bdd44b34c217d5d2bf04
-  "https://github.com/MenkeTechnologies/zsh-expand" 2375f1d6418c82edeed4b85283ef25af687df6fd
+  "https://github.com/MenkeTechnologies/zsh-expand" d4d809a817f7eb0f59a963998f3253265c31ca44
 )
 
 ZSH_CUSTOM=${ZSH_CUSTOM:-$ZSH/custom}
