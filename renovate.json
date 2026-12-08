@@ -1,6 +1,14 @@
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": ["config:best-practices"],
+	"minimumReleaseAge": "7 days",
+	"packageRules": [
+		{
+			"description": "git-refs provides no release timestamps, so minimumReleaseAge would block these updates forever",
+			"matchDatasources": ["git-refs"],
+			"minimumReleaseAge": null
+		}
+	],
 	"customManagers": [
 		{
 			"description": "Oh My Zsh and its plugins pinned to a commit in dot_zsh/plugins.sh",
