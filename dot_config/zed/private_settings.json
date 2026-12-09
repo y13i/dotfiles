@@ -14,6 +14,9 @@
     "thumb_border": "none",
     "show": "always"
   },
+  "agent": {
+    "expand_terminal_card": false
+  },
   "agent_servers": {
     "claude-acp": {
       "type": "registry"
