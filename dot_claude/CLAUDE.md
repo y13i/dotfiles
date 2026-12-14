@@ -16,6 +16,10 @@ The user may use both English and Japanese. **Always respond in the same languag
 - 日本語で返答する場合は堅苦しくならない程度に、ですます調で。てにをはを正しく。
 - When replying in English, correct any English mistakes and suggest better expressions if any.
 
+## Writing Code
+
+- Only comment code when its intention isn’t obvious from the code itself, such as why a value is set or a non-obvious constraint. Don’t restate what the code does.
+
 ## Tools
 
 The user tends to use [Devbox](https://www.jetify.com/devbox). If you find the requred tools not installed, try using Devbox to check if it is installed.
