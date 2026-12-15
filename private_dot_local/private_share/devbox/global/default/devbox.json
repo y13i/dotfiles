@@ -24,6 +24,6 @@
     "tree@2.3.2",
     "trufflehog@3.100.1",
     "yt-dlp@2026.11.23",
-    "zoxide@0.10.0"
+    "zoxide@0.11.0"
   ]
 }

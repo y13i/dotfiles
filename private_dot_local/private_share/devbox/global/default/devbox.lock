@@ -1214,51 +1214,41 @@
         }
       }
     },
-    "zoxide@0.10.0": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#zoxide",
+    "zoxide@0.11.0": {
+      "last_modified": "2026-12-10T05:00:50Z",
+      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#zoxide",
       "source": "devbox-search",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0kb4730l3swrckmbdllslp6niqwhfqk2-zoxide-0.10.0",
+              "path": "/nix/store/fs25381zh4sxfgrz6bvc2jwcmrymz2wb-zoxide-0.11.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/0kb4730l3swrckmbdllslp6niqwhfqk2-zoxide-0.10.0"
+          "store_path": "/nix/store/fs25381zh4sxfgrz6bvc2jwcmrymz2wb-zoxide-0.11.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/dw5qly25mibfxgfyyia9y02n0aly6aqg-zoxide-0.10.0",
+              "path": "/nix/store/1khc5x5npibyxylj8dkywwgvlbh1rzpl-zoxide-0.11.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/dw5qly25mibfxgfyyia9y02n0aly6aqg-zoxide-0.10.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/2bhs76rjz9a6j99vqbsi44s0j51fd48x-zoxide-0.10.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/2bhs76rjz9a6j99vqbsi44s0j51fd48x-zoxide-0.10.0"
+          "store_path": "/nix/store/1khc5x5npibyxylj8dkywwgvlbh1rzpl-zoxide-0.11.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/blwp4j36dxvxp1jiinamjvkrm2aca87b-zoxide-0.10.0",
+              "path": "/nix/store/a4k65xfj345pa2dipgddijdpcbm6s8y2-zoxide-0.11.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/blwp4j36dxvxp1jiinamjvkrm2aca87b-zoxide-0.10.0"
+          "store_path": "/nix/store/a4k65xfj345pa2dipgddijdpcbm6s8y2-zoxide-0.11.0"
         }
       }
     }
