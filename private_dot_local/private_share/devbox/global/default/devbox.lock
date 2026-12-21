@@ -39,41 +39,41 @@
         }
       }
     },
-    "argocd@3.6.3": {
-      "last_modified": "2026-12-08T14:15:20Z",
-      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#argocd",
+    "argocd@3.6.4": {
+      "last_modified": "2026-12-16T05:53:40Z",
+      "resolved": "github:NixOS/nixpkgs/dab4bb3309c761dbe4c8fec6626053983fe8159c#argocd",
       "source": "devbox-search",
-      "version": "3.6.3",
+      "version": "3.6.4",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/gs95kpx6cz8xl5xb55zhi9l2rn5p1m7n-argocd-3.6.3",
+              "path": "/nix/store/09dan7788sxpfhdsl7mccic7nsghrvl8-argocd-3.6.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/gs95kpx6cz8xl5xb55zhi9l2rn5p1m7n-argocd-3.6.3"
+          "store_path": "/nix/store/09dan7788sxpfhdsl7mccic7nsghrvl8-argocd-3.6.4"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/h1vkb7754q55x8hv76vxip5k47dq61h8-argocd-3.6.3",
+              "path": "/nix/store/vigj87nv6982qaa14z0cby43bn566g9y-argocd-3.6.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/h1vkb7754q55x8hv76vxip5k47dq61h8-argocd-3.6.3"
+          "store_path": "/nix/store/vigj87nv6982qaa14z0cby43bn566g9y-argocd-3.6.4"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/jazs1v6qia0hwqvk6rcri63i982s773n-argocd-3.6.3",
+              "path": "/nix/store/i5fi09ffk8ghhd02azzdlg1w6gzjcjwg-argocd-3.6.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/jazs1v6qia0hwqvk6rcri63i982s773n-argocd-3.6.3"
+          "store_path": "/nix/store/i5fi09ffk8ghhd02azzdlg1w6gzjcjwg-argocd-3.6.4"
         }
       }
     },
