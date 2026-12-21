@@ -1,41 +1,41 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "_1password-cli@2.42.0": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#_1password-cli",
+    "_1password-cli@2.43.0": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#_1password-cli",
       "source": "devbox-search",
-      "version": "2.42.0",
+      "version": "2.43.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/y9m4i9aw6mz24ksbp8p5i3a7x6jfbjam-1password-cli-2.42.0",
+              "path": "/nix/store/hrhx3sj6lsa47as5rih8rdmrq6sxfx3n-1password-cli-2.43.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/y9m4i9aw6mz24ksbp8p5i3a7x6jfbjam-1password-cli-2.42.0"
+          "store_path": "/nix/store/hrhx3sj6lsa47as5rih8rdmrq6sxfx3n-1password-cli-2.43.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/9yss3k2c7fcwj3r3rhvlf2rn7nypjd9v-1password-cli-2.42.0",
+              "path": "/nix/store/g7nd4kwakzy6zgigdijkfsackqznv7pr-1password-cli-2.43.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/9yss3k2c7fcwj3r3rhvlf2rn7nypjd9v-1password-cli-2.42.0"
+          "store_path": "/nix/store/g7nd4kwakzy6zgigdijkfsackqznv7pr-1password-cli-2.43.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/nxqnrrcgfgp1h5v5ksvk31530wzq0p44-1password-cli-2.42.0",
+              "path": "/nix/store/0dyxakbncb09y5x5shi9fr10k6gmsdm9-1password-cli-2.43.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/nxqnrrcgfgp1h5v5ksvk31530wzq0p44-1password-cli-2.42.0"
+          "store_path": "/nix/store/0dyxakbncb09y5x5shi9fr10k6gmsdm9-1password-cli-2.43.0"
         }
       }
     },
