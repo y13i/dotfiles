@@ -281,56 +281,56 @@
         }
       }
     },
-    "fzf@0.75.0": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#fzf",
+    "fzf@0.76.0": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#fzf",
       "source": "devbox-search",
-      "version": "0.75.0",
+      "version": "0.76.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/qkh56d457z519g81ap89zld2lyjqxz4r-fzf-0.75.0",
+              "path": "/nix/store/4qqz5iqk6c2bif57pd1vvjn61vn5434r-fzf-0.76.0",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/fcvf9zvlpfm5jg4bnyxlr2yrla2d124p-fzf-0.75.0-man",
+              "path": "/nix/store/fjhp2isrjwz68x9xc6b8mrjnbx992wvi-fzf-0.76.0-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/qkh56d457z519g81ap89zld2lyjqxz4r-fzf-0.75.0"
+          "store_path": "/nix/store/4qqz5iqk6c2bif57pd1vvjn61vn5434r-fzf-0.76.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/g4l6252fp8naafj6s81aba3dzv03y96m-fzf-0.75.0",
+              "path": "/nix/store/rg858l0sjjj58lj380ifwn77ifi4dmqv-fzf-0.76.0",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/fqx02gzxnmi4bnmsm2knzwxzz82ajbb0-fzf-0.75.0-man",
+              "path": "/nix/store/i28ybif34h7s7rnwya3qa9h1sdx3j3g2-fzf-0.76.0-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/g4l6252fp8naafj6s81aba3dzv03y96m-fzf-0.75.0"
+          "store_path": "/nix/store/rg858l0sjjj58lj380ifwn77ifi4dmqv-fzf-0.76.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/f4f52f7rb4d1xrvis7j1hs7mvxi3rjnd-fzf-0.75.0",
+              "path": "/nix/store/pv4a4n3vqrhnhs02c9f132ry92nkw8yb-fzf-0.76.0",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/q46qm7ad326jd39rim4vgybb1pahf219-fzf-0.75.0-man",
+              "path": "/nix/store/wf596cbrh6g7scb1ryj4jmk6wvk3cqms-fzf-0.76.0-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/f4f52f7rb4d1xrvis7j1hs7mvxi3rjnd-fzf-0.75.0"
+          "store_path": "/nix/store/pv4a4n3vqrhnhs02c9f132ry92nkw8yb-fzf-0.76.0"
         }
       }
     },
