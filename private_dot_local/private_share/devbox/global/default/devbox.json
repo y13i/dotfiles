@@ -12,7 +12,7 @@
     "herdr@0.9.5",
     "jq@1.8.2",
     "k9s@0.60.0",
-    "kubectl-ktop@0.7.9",
+    "kubectl-ktop@0.8.0",
     "kubectl-neat@2.0.3",
     "kubectl-view-allocations@3.2.0",
     "kubectl@1.37.4",
