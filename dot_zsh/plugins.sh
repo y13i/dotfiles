@@ -5,7 +5,7 @@
 # Oh My Zsh comes first: the plugins are installed inside it ($ZSH/custom).
 # Its own updater is disabled in .zshrc, so that it stays at the pin.
 pins=(
-  "https://github.com/ohmyzsh/ohmyzsh" 3655f0065ddc5d5c53211581de215a3d7f95ed5b
+  "https://github.com/ohmyzsh/ohmyzsh" 0893db3e715cd36b26095739aa6ea546d6cf77fc
   "https://github.com/zsh-users/zsh-autosuggestions" 85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5
   "https://github.com/zsh-users/zsh-syntax-highlighting" e6683f20e5c38d3e5447f45845d04ddda75d0f23
   "https://github.com/MenkeTechnologies/zsh-expand" d4d809a817f7eb0f59a963998f3253265c31ca44
