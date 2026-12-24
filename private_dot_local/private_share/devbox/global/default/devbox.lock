@@ -607,41 +607,41 @@
         }
       }
     },
-    "kubectl-ktop@0.7.9": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#kubectl-ktop",
+    "kubectl-ktop@0.8.0": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#kubectl-ktop",
       "source": "devbox-search",
-      "version": "0.7.9",
+      "version": "0.8.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1l7gm999667492kkvydwg12syl9fji04-kubectl-ktop-0.7.9",
+              "path": "/nix/store/aqsmwiqplqnxspv3nx961s2znyi5sgfs-kubectl-ktop-0.8.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/1l7gm999667492kkvydwg12syl9fji04-kubectl-ktop-0.7.9"
+          "store_path": "/nix/store/aqsmwiqplqnxspv3nx961s2znyi5sgfs-kubectl-ktop-0.8.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/q16lp5xahwickf3f57fgj22ab0r3qz32-kubectl-ktop-0.7.9",
+              "path": "/nix/store/j4fn31l7687n69l4c8km7q0j5h599r4r-kubectl-ktop-0.8.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/q16lp5xahwickf3f57fgj22ab0r3qz32-kubectl-ktop-0.7.9"
+          "store_path": "/nix/store/j4fn31l7687n69l4c8km7q0j5h599r4r-kubectl-ktop-0.8.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ihk4kd2s5n8rjb18pqasqgy9as46csjg-kubectl-ktop-0.7.9",
+              "path": "/nix/store/6v8y14vhwa3zk9jnan7w4cpz5mya2nig-kubectl-ktop-0.8.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ihk4kd2s5n8rjb18pqasqgy9as46csjg-kubectl-ktop-0.7.9"
+          "store_path": "/nix/store/6v8y14vhwa3zk9jnan7w4cpz5mya2nig-kubectl-ktop-0.8.0"
         }
       }
     },
