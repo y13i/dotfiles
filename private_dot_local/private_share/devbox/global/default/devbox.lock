@@ -1127,80 +1127,80 @@
         }
       }
     },
-    "yt-dlp@2026.11.23": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#yt-dlp",
+    "yt-dlp@2026.12.12": {
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#yt-dlp",
       "source": "devbox-search",
-      "version": "2026.11.23",
+      "version": "2026.12.12",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0zd5fxqwswffb5k5d3mirhyx1cldn45w-yt-dlp-2026.11.23",
+              "path": "/nix/store/ycm7hqy27h4lkd203zdn4fva01cwli2p-yt-dlp-2026.12.12",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/kkygrbzlc4av15d4qa4rkqpmg91354wk-yt-dlp-2026.11.23-man",
+              "path": "/nix/store/ym6w7z1mgjfswg2axfsvqcdf5kw75f0n-yt-dlp-2026.12.12-man",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/bjcjrf2r3cdkdg8zd4bc2rrkkgh6f6rp-yt-dlp-2026.11.23-dist"
+              "path": "/nix/store/0hsfh50j42j04nhngrq4bxzqmfa96i3h-yt-dlp-2026.12.12-dist"
             },
             {
               "name": "doc",
-              "path": "/nix/store/3d9rjwgfzz71kbgvff60z5lz7r111djy-yt-dlp-2026.11.23-doc"
+              "path": "/nix/store/r4744x9445s9ylpqvzrzs29f14ggym8b-yt-dlp-2026.12.12-doc"
             }
           ],
-          "store_path": "/nix/store/0zd5fxqwswffb5k5d3mirhyx1cldn45w-yt-dlp-2026.11.23"
+          "store_path": "/nix/store/ycm7hqy27h4lkd203zdn4fva01cwli2p-yt-dlp-2026.12.12"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/yk44rdhk0r55kwn13zlz0xl414igbl40-yt-dlp-2026.11.23",
+              "path": "/nix/store/km0mmsf87q979ckirkbxpc38vjl1fbhb-yt-dlp-2026.12.12",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/yz5yxlxy56jx38bnb9y9dxi6hcmwwzd0-yt-dlp-2026.11.23-man",
+              "path": "/nix/store/s360pc6k8pm0k58skqjgbcl1g1v7xwvy-yt-dlp-2026.12.12-man",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/gfvkpisyid3qz4z9jqvigq8b6ihk0rkc-yt-dlp-2026.11.23-dist"
+              "path": "/nix/store/dmiy3f0pi34y20w8b3smxvqfdlaq4kip-yt-dlp-2026.12.12-dist"
             },
             {
               "name": "doc",
-              "path": "/nix/store/jx7g57lfmnpxn1q7cjhvw2gg1ns3i284-yt-dlp-2026.11.23-doc"
+              "path": "/nix/store/xmqs8ns8zqjcwgx8ggjjizr5ii0c5pyq-yt-dlp-2026.12.12-doc"
             }
           ],
-          "store_path": "/nix/store/yk44rdhk0r55kwn13zlz0xl414igbl40-yt-dlp-2026.11.23"
+          "store_path": "/nix/store/km0mmsf87q979ckirkbxpc38vjl1fbhb-yt-dlp-2026.12.12"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/mvid2kvhzvwhp4lpnngjcg41q7lr3qy3-yt-dlp-2026.11.23",
+              "path": "/nix/store/07g0gl8gv9z9ka2kyqhy68ikwj1g4lqp-yt-dlp-2026.12.12",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/5kai0dd71gdv40kzi4l03c8v8qn5ikbi-yt-dlp-2026.11.23-man",
+              "path": "/nix/store/z4nkj4r726jf3235r7nqjkln544x4qkw-yt-dlp-2026.12.12-man",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/8phfq4vmkcby6w14360drmr3ll4nvndq-yt-dlp-2026.11.23-dist"
+              "path": "/nix/store/xb5gpnkad6wp2rcyqynnfl08dnrlsgq2-yt-dlp-2026.12.12-dist"
             },
             {
               "name": "doc",
-              "path": "/nix/store/h14cj3ga9i80xsjhdrcr1vrjm1za6w2v-yt-dlp-2026.11.23-doc"
+              "path": "/nix/store/9d5qn34bcrqf8mr90jxgz80g9nmmfy9s-yt-dlp-2026.12.12-doc"
             }
           ],
-          "store_path": "/nix/store/mvid2kvhzvwhp4lpnngjcg41q7lr3qy3-yt-dlp-2026.11.23"
+          "store_path": "/nix/store/07g0gl8gv9z9ka2kyqhy68ikwj1g4lqp-yt-dlp-2026.12.12"
         }
       }
     },
