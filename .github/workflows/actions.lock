@@ -5,15 +5,15 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/renovate.yml':
         - 'actions/create-github-app-token@v3.5.0'
-        - 'renovatebot/github-action@v48.0.3'
+        - 'renovatebot/github-action@v48.0.4'
 dependencies:
     'actions/create-github-app-token@v3.5.0':
         ref: 'v3.5.0'
         commit: 'sha1-acaece7d8da19e4b5d04e168913c70a76932682e'
         owner_id: 44036562
         repo_id: 642580244
-    'renovatebot/github-action@v48.0.3':
-        ref: 'v48.0.3'
-        commit: 'sha1-cd01a7e29b5091242878d716318b19d554f7ee30'
+    'renovatebot/github-action@v48.0.4':
+        ref: 'v48.0.4'
+        commit: 'sha1-6207c0d561960041bfbfef7521f6603c895b286a'
         owner_id: 38656520
         repo_id: 252754603
