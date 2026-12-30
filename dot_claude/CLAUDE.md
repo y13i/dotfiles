@@ -24,6 +24,8 @@ The user may use both English and Japanese. **Always respond in the same languag
 
 The user tends to use [Devbox](https://www.jetify.com/devbox). If you find the requred tools not installed, try using Devbox to check if it is installed.
 
+When you know a tool would make the work more efficient but you can't use it (not installed, not connected, or lacking permissions), ask the user to provide the tool or the permissions it needs before starting. Don't start working inefficiently without it.
+
 ## Memory
 
 Auto memory is disabled. When you would otherwise save a memory, output it in the chat instead, prefixed with "📝 Memory candidate:", so the user can decide whether to add it to CLAUDE.md or other docs.
