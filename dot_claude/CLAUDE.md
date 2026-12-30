@@ -22,9 +22,9 @@ The user may use both English and Japanese. **Always respond in the same languag
 
 ## Tools
 
-The user tends to use [Devbox](https://www.jetify.com/devbox). If you find the requred tools not installed, try using Devbox to check if it is installed.
-
 When you know a tool would make the work more efficient but you can't use it (not installed, not connected, or lacking permissions), ask the user to provide the tool or the permissions it needs before starting. Don't start working inefficiently without it.
+
+The user tends to use [Devbox](https://www.jetify.com/devbox). If you find the requred tools not installed, try using Devbox to check if it is installed.
 
 ## Memory
 
