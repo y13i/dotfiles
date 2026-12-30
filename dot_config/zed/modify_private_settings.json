@@ -1,0 +1,67 @@
+#!/bin/sh
+# Merge chezmoi-managed keys into the existing ~/.config/zed/settings.json.
+# Keys not listed here (the agent's model, effort, ...) stay local to each machine and don't show up in `chezmoi diff`.
+# Zed's settings are JSONC, so comments and trailing commas are stripped before parsing.
+# When every managed key already matches, the file is passed through verbatim to keep its comments and formatting.
+set -eu
+
+# The trailing "x" keeps command substitution from eating the file's final newlines.
+current=$(cat; printf x)
+current=${current%x}
+
+managed=$(
+  cat <<'JSON'
+{
+  "project_panel": {
+    "dock": "right"
+  },
+  "minimap": {
+    "thumb_border": "none",
+    "show": "always"
+  },
+  "agent": {
+    "expand_terminal_card": false
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "default_config_options": {
+        "mode": "auto"
+      },
+      "type": "registry"
+    }
+  },
+  "terminal": {
+    "font_family": "Cascadia Code NF",
+    "copy_on_select": true
+  },
+  "cli_default_open_behavior": "new_window",
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark"
+  }
+}
+JSON
+)
+
+merged=$(printf '%s' "$current" | jq -Rs --argjson managed "$managed" '
+  # Matching string literals first keeps "//" and "," inside them intact.
+  def strip($pattern): gsub("(?<str>\"(?:\\\\.|[^\"\\\\])*\")|" + $pattern; .str // "");
+  def parse_jsonc:
+    strip("//[^\\n]*|/\\*[\\s\\S]*?\\*/")
+    | strip(",(?=\\s*[\\]}])")
+    | if test("\\S") then fromjson else {} end;
+
+  parse_jsonc as $current
+  | ($current * $managed)
+  | if . == $current then empty else . end
+')
+
+if [ -n "$merged" ]; then
+  printf '%s\n' "$merged"
+else
+  printf '%s' "$current"
+fi
