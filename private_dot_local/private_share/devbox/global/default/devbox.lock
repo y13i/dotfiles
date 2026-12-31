@@ -607,41 +607,41 @@
         }
       }
     },
-    "kubectl-ktop@0.8.0": {
-      "last_modified": "2026-12-17T07:46:21Z",
-      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#kubectl-ktop",
+    "kubectl-ktop@0.8.1": {
+      "last_modified": "2026-12-30T06:52:16Z",
+      "resolved": "github:NixOS/nixpkgs/c844c734907996d0ba3628f9b4815934b41e6248#kubectl-ktop",
       "source": "devbox-search",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/aqsmwiqplqnxspv3nx961s2znyi5sgfs-kubectl-ktop-0.8.0",
+              "path": "/nix/store/4dcxr404j9p29ycrc25q47fd43gy7ixg-kubectl-ktop-0.8.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/aqsmwiqplqnxspv3nx961s2znyi5sgfs-kubectl-ktop-0.8.0"
+          "store_path": "/nix/store/4dcxr404j9p29ycrc25q47fd43gy7ixg-kubectl-ktop-0.8.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/j4fn31l7687n69l4c8km7q0j5h599r4r-kubectl-ktop-0.8.0",
+              "path": "/nix/store/qf3hn29gn78bpm0sijx28j2rqaknv055-kubectl-ktop-0.8.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/j4fn31l7687n69l4c8km7q0j5h599r4r-kubectl-ktop-0.8.0"
+          "store_path": "/nix/store/qf3hn29gn78bpm0sijx28j2rqaknv055-kubectl-ktop-0.8.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/6v8y14vhwa3zk9jnan7w4cpz5mya2nig-kubectl-ktop-0.8.0",
+              "path": "/nix/store/vv1cmhlj2fjl7g2rh8whb2gisf7y435k-kubectl-ktop-0.8.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/6v8y14vhwa3zk9jnan7w4cpz5mya2nig-kubectl-ktop-0.8.0"
+          "store_path": "/nix/store/vv1cmhlj2fjl7g2rh8whb2gisf7y435k-kubectl-ktop-0.8.1"
         }
       }
     },
