@@ -7,7 +7,7 @@
 pins=(
   "https://github.com/ohmyzsh/ohmyzsh" fb8eb6ccb610ea99351a3c8bb76d147f2571fd02
   "https://github.com/zsh-users/zsh-autosuggestions" 85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5
-  "https://github.com/zsh-users/zsh-syntax-highlighting" 018091c7374aaa1ff5dd352e9c180fbe3dcdab28
+  "https://github.com/zsh-users/zsh-syntax-highlighting" 85d8df2429db0a1eba933f2d4d1f06ed4782f2ae
   "https://github.com/MenkeTechnologies/zsh-expand" d4d809a817f7eb0f59a963998f3253265c31ca44
 )
 
