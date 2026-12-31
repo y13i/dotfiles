@@ -2,8 +2,8 @@
   "lockfile_version": "1",
   "packages": {
     "chezmoi@2.74.2": {
-      "last_modified": "2026-11-28T20:25:06Z",
-      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#chezmoi",
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#chezmoi",
       "source": "devbox-search",
       "version": "2.74.2",
       "systems": {
@@ -11,37 +11,37 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/pvjyxki0rz0z83v43d6m15l7m878bcnv-chezmoi-2.74.2",
+              "path": "/nix/store/260xbm7vh66lbymr4daxqwakm34bj4r1-chezmoi-2.74.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/pvjyxki0rz0z83v43d6m15l7m878bcnv-chezmoi-2.74.2"
+          "store_path": "/nix/store/260xbm7vh66lbymr4daxqwakm34bj4r1-chezmoi-2.74.2"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/rkb4mzpr0ac1by53afnpc3cwm33lvsz1-chezmoi-2.74.2",
+              "path": "/nix/store/a9fz2qs0ysw6ry1v9pldrawkanzlz6xh-chezmoi-2.74.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/rkb4mzpr0ac1by53afnpc3cwm33lvsz1-chezmoi-2.74.2"
+          "store_path": "/nix/store/a9fz2qs0ysw6ry1v9pldrawkanzlz6xh-chezmoi-2.74.2"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/syh1f657vspbs93f8b5qrb5q4q1ryzmm-chezmoi-2.74.2",
+              "path": "/nix/store/cp3bk1nvcz0fryxymq2chyk55hxdn4ms-chezmoi-2.74.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/syh1f657vspbs93f8b5qrb5q4q1ryzmm-chezmoi-2.74.2"
+          "store_path": "/nix/store/cp3bk1nvcz0fryxymq2chyk55hxdn4ms-chezmoi-2.74.2"
         }
       }
     },
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd?lastModified=1796090349&narHash=sha256-5srci57zsJ5GoJXaLjCpxTUI%2FD8FJTt%2BuDCcC4gMcC0%3D"
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575?lastModified=1797493581&narHash=sha256-HMxPvn%2BE8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A%3D"
     }
   }
 }
