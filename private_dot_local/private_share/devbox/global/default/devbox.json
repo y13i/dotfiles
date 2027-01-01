@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.17.5/.schema/devbox.schema.json",
   "packages": [
-    "_1password-cli@2.43.0",
+    "_1password-cli@2.44.0",
     "argocd@3.6.6",
     "dprint@0.67.1",
     "eza@0.23.5",
